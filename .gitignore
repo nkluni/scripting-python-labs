@@ -1,0 +1,9 @@
+#Enviroment 
+.venv/
+
+#Cache
+.ruff_cache/
+__pycache__/
+
+#Scouce 
+data/
